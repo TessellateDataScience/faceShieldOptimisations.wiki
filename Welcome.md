@@ -1,6 +1,6 @@
 # Welcome to our repository of pro-activist actionable information!
 
-There is a relative lack of research into flud dynamics of flow out of a person's mouth, compared to jet flow. As this flow is likely intermittant (pulsatile), dependent on the exact words spoken, it is more complex than a simple jet of constant flow rate. 
+There is a relatively large lack of research into fluid dynamics of flow out of a person's mouth, compared to jet flow. As this flow is likely intermittent (with bursts of high-momentum events that are superimposed on a constant lower-momentum background. ), dependent on the exact words spoken, it is more complex than a simple jet of constant flow rate. 
 
 Less is understood as compared to non-changing jet flow (where the potential applications are geared towards more industrial processes & control), as such areas can be investigated more easily. However, recent investigations from the health perspective of [1] then [2] attempt to provide some real data, in addition to computational results. 
 
