@@ -9,6 +9,6 @@ Although each country has it's own Intellectual Property framework that is separ
    c) capable of industrial application [1].
 2. Exclusions include: methods or process or treatment for the diagnosis or treatment of diseases.
 
-Some countries drop the industrial application requirement (1c). Countries including India, China (and most European-based ones) attempt to exclude disease-related patents (2), while countries such as the US, UK, etc permit patenting in this field.  
+Some countries drop the industrial application requirement (1c). Countries including India, China, Pakistan (and most European-based ones) attempt to exclude disease-related patents (2), while countries such as the US, UK, etc permit patenting in this field.  
 
 [1] Definition: Industrial applicability: https://en.wikipedia.org/wiki/Industrial_applicability
