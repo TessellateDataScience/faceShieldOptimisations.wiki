@@ -1,0 +1,9 @@
+Our research relies on a _computational fluid dynamics_ methodology. As such, we've conducted some investigations focussing on the reliability of this computational approach to generate results that are relatively accurate and precise. We've tried to establish greater confidence that our results are relatively insensitive to numerical parameters (verification) and also somewhat represent the 'real-world' physical airflow (validation).
+
+## Verification
+We investigated the effect of changing numerical (internal) parameters on the resultant computational results. We primarily measured the number of bioaerosols inhaled by the person listening (quantitative metric). Generally we maintained moderate precision of inhaled values for lower computational cost by selecting convergence tolerance (i.e. (residuals_) values that were a combination of tighter (for standard solvers) & relaxed (for PIMPLE-based solver) than the standard (1e-4). 
+
+## Validation
+Our computation results gave insight into the airflow exiting the mouth and further down-stream. The bioaerosols’ trajectory appeared somewhat consistent with some speech 'clouds' captured in physical experiments for particular values of our custom boundary condition. Generally we approached a realistic cloud using a lower value of _axial velocity_ in combination with moderate value of _fluctuation scale_. 
+
+However such real-world data is in very short-supply, thus a stronger dataset is required for more rigorous validation of our computational modelling (especially for our longer speaking times that includes more complex speech than basic elements such as syllables). We are in the process of creating this real-world dataset.
