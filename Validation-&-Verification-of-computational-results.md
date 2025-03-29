@@ -1,7 +1,20 @@
 Our research relies on a _computational fluid dynamics_ methodology. As such, we've conducted some investigations focussing on the reliability of this computational approach to generate results that are relatively accurate and precise. We've tried to establish greater confidence that our results are relatively insensitive to numerical parameters (verification) and also somewhat represent the 'real-world' physical airflow (validation).
 
 ## Verification
-We investigated the effect of changing numerical (internal) parameters on the resultant computational results. We primarily measured the number of bioaerosols inhaled by the person listening (quantitative metric). Generally we maintained moderate precision of inhaled values for lower computational cost by selecting convergence tolerance (i.e. _residuals_) values that were a combination of tighter (for standard solvers) & relaxed (for PIMPLE-based solver) than the standard (1e-4). 
+We investigated the effect of changing numerical (internal) parameters on the resultant computational results. We primarily measured the number of bioaerosols inhaled by the person listening (quantitative metric). Generally we maintained moderate precision of inhaled values for lower computational cost by selecting convergence tolerance (i.e. _residuals_) values that were a combination of tighter (for standard solvers) & relaxed (for PIMPLE-based solver). Specifically, the table below shows the inhaled bioaerosols for differing residual values, with the middle column showing the metric value when varying the PIMPLE-based residuals, while the right column shows the metric while varying the standard solvers residuals. 
+
+| Residual value | Bioaerosols (PIMPLE-based) | Bioaerosols (standard-based) |
+| --------  | ------------------- |-----------------------|
+| None      | 	     1465         | -                     |
+| 1e-1      |	     1420         | -                     |
+| 1e-2      |	     1478         | -                     |
+| 1e-3      |	     1444         | 1453                  |
+| 1e-4      |	     1459         | 1465                  |
+| 1e-5      | -                   | 1588                  |
+| 1e-6      | -                   | 1521                  |
+| 1e-7      | -                   | 1596                  |
+| 1e-8      | -                   | 1621                  |
+| 1e-9      | -                   | 1423                  |
 
 ## Validation
 Our computation results gave insight into the airflow exiting the mouth and further down-stream. The bioaerosols’ trajectory appeared somewhat consistent with some limited speech 'clouds' captured in physical experiments for particular values of our custom boundary condition. 
